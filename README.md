@@ -8,7 +8,7 @@ The studio's public site: plain HTML and CSS, no build step. Served by GitHub Pa
 - `assets/`: shared styles, logo and self-hosted fonts (Bricolage Grotesque, Figtree; SIL OFL)
 
 ## Adding an app
-1. Copy `beatwise/` to `<app>/` (the app repo's name without `-app`), replace the icon and rewrite the text from the app's notes and in-app privacy screen. Keep links relative.
+1. Copy `beatwise/` to `<app>/`, named after the app's store name in lowercase (this becomes the subdomain), replace the icon and rewrite the text from the app's notes and in-app privacy screen. Keep links relative.
 2. Add a card for it in the `#apps` grid of `index.html` and a line under "App policies" in `privacy/index.html`.
 3. In the store listings use `https://<app>.bubcub.app/privacy/` as the privacy URL and `https://<app>.bubcub.app/#support` as the support URL.
 
