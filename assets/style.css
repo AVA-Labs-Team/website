@@ -72,7 +72,7 @@ p { margin: 0; text-wrap: pretty; }
 .hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
 .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.875rem; color: var(--coral); text-transform: uppercase; letter-spacing: 0.08em; }
 .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
-.hero h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); margin: 18px 0 22px; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); margin: 0 0 22px; }
 .hero h1 em { font-style: normal; color: var(--blue); }
 .hero .lead { font-size: 1.25rem; color: var(--muted); max-width: 34ch; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
@@ -138,9 +138,8 @@ section { padding: 96px 0; }
 /* Principles */
 .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .principle { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: grid; gap: 12px; align-content: start; }
-.principle .icon { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--sunk); color: var(--blue); }
-.principle .icon svg { width: 24px; height: 24px; }
-.principle h3 { font-size: 1.25rem; }
+.principle h3 { font-size: 1.25rem; display: flex; align-items: center; gap: 10px; }
+.principle h3 svg { width: 22px; height: 22px; flex: none; color: var(--blue); }
 .principle p { color: var(--muted); font-size: 0.975rem; }
 @media (max-width: 960px) { .grid4 { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .grid4 { grid-template-columns: 1fr; } }
