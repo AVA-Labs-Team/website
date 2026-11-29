@@ -16,4 +16,6 @@ Each app's own site (`<app>.bubcub.app`: app page, support, privacy policy) live
 Preview locally: `python3 -m http.server` and open http://localhost:8000.
 
 ## Hosting
-Today GitHub Pages serves a preview at https://bubcub.github.io/website/. The domain is on Cloudflare; hosting for bubcub.app and the app subdomains is not set up yet.
+Cloudflare Pages, in Aniket's Cloudflare account (where bubcub.app is registered). Project `bubcub` deploys `main` of this repo to https://bubcub.app (and www); pull requests get preview URLs on `*.bubcub.pages.dev`. DNS: proxied CNAMEs `bubcub.app` and `www` → `bubcub.pages.dev`. The domain's mail is Zoho (MX, SPF, DKIM records): leave those alone and don't turn on Cloudflare Email Routing.
+
+Each app's site is its own Pages project from that app's repo (output folder `site`, production branch `main`, no build) with the custom domain `<app>.bubcub.app` and a proxied CNAME `<app>` → `<project>.pages.dev`.
