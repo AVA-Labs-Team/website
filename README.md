@@ -2,9 +2,15 @@
 
 The studio's public site: plain HTML and CSS, no build step. Served by GitHub Pages.
 
-- `index.html`: home page
-- `privacy/`: privacy policy (the stores need a public URL; Beatwise links to `/privacy/#beatwise`)
-- `assets/`: styles, logo, app icons and self-hosted fonts (Bricolage Grotesque, Figtree; SIL OFL)
+- `index.html`: studio home page, with a card per app
+- `privacy/`: studio and website privacy, linking to each app's policy
+- `<app>/`: one folder per app: `index.html` (app page with support FAQ), `privacy/` (the store listing's privacy URL), `icon.png`. Each folder will also be served as `<app>.bubcub.app`.
+- `assets/`: shared styles, logo and self-hosted fonts (Bricolage Grotesque, Figtree; SIL OFL)
+
+## Adding an app
+1. Copy `beatwise/` to `<app>/` (the app repo's name without `-app`), replace the icon and rewrite the text from the app's notes and in-app privacy screen. Keep links relative.
+2. Add a card for it in the `#apps` grid of `index.html` and a line under "App policies" in `privacy/index.html`.
+3. In the store listings use `https://<app>.bubcub.app/privacy/` as the privacy URL and `https://<app>.bubcub.app/#support` as the support URL.
 
 Preview locally: `python3 -m http.server` and open http://localhost:8000.
 
