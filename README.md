@@ -1,20 +1,19 @@
 # BubCub website
 
-The studio's public site: plain HTML and CSS, no build step. Served by GitHub Pages.
+The studio's public site (bubcub.app): plain HTML and CSS, no build step.
 
-- `index.html`: studio home page, with a card per app
+- `index.html`: studio home page, with a card per app linking to the app's own site
 - `privacy/`: studio and website privacy, linking to each app's policy
-- `<app>/`: one folder per app: `index.html` (app page with support FAQ), `privacy/` (the store listing's privacy URL), `icon.png`. Each folder will also be served as `<app>.bubcub.app`.
-- `assets/`: shared styles, logo and self-hosted fonts (Bricolage Grotesque, Figtree; SIL OFL)
+- `assets/`: shared styles, logo, self-hosted fonts (Bricolage Grotesque, Figtree; SIL OFL), and `apps/` with each app's icon and one screenshot
+
+Each app's own site (`<app>.bubcub.app`: app page, support, privacy policy) lives in that app's repo under `site/`, so it changes in the same PR as the app. See the "Website" section of the app's CLAUDE.md.
 
 ## Adding an app
-1. Copy `beatwise/` to `<app>/`, named after the app's store name in lowercase (this becomes the subdomain), replace the icon and rewrite the text from the app's notes and in-app privacy screen. Keep links relative.
-2. Add a card for it in the `#apps` grid of `index.html` and a line under "App policies" in `privacy/index.html`.
+1. In the app repo, copy `site/` from hrv-stress-monitor (Beatwise) and the "Website" section of its CLAUDE.md, then rewrite the text, icon and screenshots.
+2. Here: add the icon to `assets/apps/`, a card in the `#apps` grid of `index.html` linking to `https://<app>.bubcub.app/`, and a line under "App policies" in `privacy/index.html`.
 3. In the store listings use `https://<app>.bubcub.app/privacy/` as the privacy URL and `https://<app>.bubcub.app/#support` as the support URL.
 
 Preview locally: `python3 -m http.server` and open http://localhost:8000.
 
-## Connecting bubcub.app
-1. In the repo's Settings → Pages, set Custom domain to `bubcub.app` (this commits a `CNAME` file).
-2. At the DNS provider, add A records for `bubcub.app` to 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, and a CNAME `www` → `ava-labs-team.github.io` (or the org's new name if it was renamed).
-3. Once the certificate is issued, tick "Enforce HTTPS". `.app` domains only work over HTTPS.
+## Hosting
+Today GitHub Pages serves a preview at https://ava-labs-team.github.io/website/. The domain is on Cloudflare; hosting for bubcub.app and the app subdomains is not set up yet.
