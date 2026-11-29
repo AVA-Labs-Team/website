@@ -16,4 +16,4 @@ Each app's own site (`<app>.bubcub.app`: app page, support, privacy policy) live
 Preview locally: `python3 -m http.server` and open http://localhost:8000.
 
 ## Hosting
-Today GitHub Pages serves a preview at https://ava-labs-team.github.io/website/. The domain is on Cloudflare; hosting for bubcub.app and the app subdomains is not set up yet.
+Today GitHub Pages serves a preview at https://bubcub.github.io/website/. The domain is on Cloudflare; hosting for bubcub.app and the app subdomains is not set up yet.
