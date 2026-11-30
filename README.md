@@ -9,7 +9,7 @@ The studio's public site (bubcub.app): plain HTML and CSS, no build step.
 Each app's own site (`<app>.bubcub.app`: app page, support, privacy policy) lives in that app's repo under `site/`, so it changes in the same PR as the app. See the "Website" section of the app's CLAUDE.md.
 
 ## Adding an app
-1. In the app repo, copy `site/` from hrv-stress-monitor (Beatwise) and the "Website" section of its CLAUDE.md, then rewrite the text, icon and screenshots.
+1. In the app repo, copy `site/` from hrv-stress-monitor (Heartkeel) and the "Website" section of its CLAUDE.md, then rewrite the text, icon and screenshots.
 2. Here: add the icon to `assets/apps/`, a card in the `#apps` grid of `index.html` linking to `https://<app>.bubcub.app/`, and a line under "App policies" in `privacy/index.html`.
 3. In the store listings use `https://<app>.bubcub.app/privacy/` as the privacy URL and `https://<app>.bubcub.app/#support` as the support URL.
 
