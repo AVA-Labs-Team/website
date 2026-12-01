@@ -4,7 +4,7 @@ The studio's public site (bubcub.app): plain HTML and CSS, no build step.
 
 - `index.html`: studio home page, with a card per app linking to the app's own site
 - `privacy/`: studio and website privacy, linking to each app's policy
-- `assets/`: shared styles, logo, self-hosted fonts (Bricolage Grotesque, Figtree; SIL OFL), and `apps/` with each app's icon and one screenshot
+- `assets/`: shared styles, logo (`logo.svg` for the header, `favicon.svg` is the simpler cut for small sizes, `brand/` has the lockups and the GitHub org avatar), self-hosted fonts (Bricolage Grotesque, Figtree; SIL OFL), and `apps/` with each app's icon and one screenshot
 
 Each app's own site (`<app>.bubcub.app`: app page, support, privacy policy) lives in that app's repo under `site/`, so it changes in the same PR as the app. See the "Website" section of the app's CLAUDE.md.
 
