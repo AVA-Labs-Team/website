@@ -38,13 +38,13 @@ bubcub.app is the home of BubCub, a two-person independent studio that ships sma
 - Tagline: "We raise the apps we wanted for ourselves." It leads the site, replacing "Small apps that do one thing well" as the headline.
 - Voice: plain, warm, honest; no hype.
 - Look: "Sticker sheet", chosen by Vansh on 2 Dec 2026 from the round-5 mocks (`.impeccable/mocks/decision/r4-stickers.html`), replacing his earlier brief for a neutral look. Everything is a die-cut sticker: thick white outlines, flat bright colours (coral, sun, sky, mint, pink on navy), Bagel Fat One for display and Figtree for text, cub mascots, the app list as a sheet with empty slots for the next apps. Stickers keep their colours in dark mode; only the page under them changes.
-- Principles already published: private by default, one job done well, honest pricing, iPhone and Android at the same time.
+- Principles on the site: one job done well, honest pricing, iPhone and Android at the same time. Vansh removed "private by default", the "build it in two weeks" claim, the steps section and the intro paragraph under the headline on 3 Dec 2026; don't add them back.
 
 ## Evidence on Hand
 
 - Heartkeel icon `assets/apps/heartkeel.png` and one real screenshot `assets/apps/heartkeel-today.webp`.
 - No reviews, download numbers, press or testimonials exist. Do not invent them.
-- Facts that may be stated: two-person studio; about two weeks per app; no accounts needed; iPhone and Android launched together.
+- Facts that may be stated: two-person studio; no accounts needed; iPhone and Android launched together. Don't mention how long an app takes to build.
 
 ## Product Principles
 

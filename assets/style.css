@@ -37,7 +37,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 :focus-visible { outline: 3px solid var(--sky); outline-offset: 4px; border-radius: 8px; }
 
 /* die-cut outline: four hard white shadows plus a soft drop */
-.stk, .big, .badge, .round, .slot em, .steps i {
+.stk, .big, .badge, .round, .slot em {
   filter: drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 6px 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 10px 10px rgba(22, 40, 59, .22));
 }
 .stk { display: inline-block; }
@@ -56,7 +56,6 @@ h1 {
   paint-order: stroke fill; -webkit-text-stroke: 14px #fff; filter: drop-shadow(0 10px 10px rgba(22, 40, 59, .18));
 }
 h1 span { color: var(--coral); }
-.sub { margin-top: 26px; max-width: 38ch; font-size: 1.25rem; color: var(--muted); }
 .arrival { position: relative; }
 .big { position: relative; background: var(--sun); color: var(--navy); border-radius: 44px; padding: 34px 34px 30px; rotate: -3deg; }
 .peel { position: absolute; right: 0; top: 0; width: 70px; height: 70px; border-radius: 0 44px 0 0; background: linear-gradient(225deg, var(--bg) 0 49%, #fff 50% 56%, #E9EBF0 57%); }
@@ -89,22 +88,15 @@ h1 span { color: var(--coral); }
 .slot em { position: absolute; top: -12px; right: -6px; font: 400 1rem var(--display); font-style: normal; background: var(--sun); color: var(--navy); padding: 4px 10px; border-radius: 999px; rotate: 8deg; filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff); }
 .slot.empty { justify-content: center; color: var(--muted); font-weight: 700; }
 
-.rules { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 30px; }
+.rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 30px; }
 .rules li { text-align: center; }
 .round { display: grid; place-items: center; width: 130px; height: 130px; margin: 0 auto 14px; border-radius: 50%; }
 .round svg { width: 56px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.round.coral { background: var(--coral); } .round.sky { background: var(--sky); } .round.mint { background: var(--mint); }
+.round.sky { background: var(--sky); } .round.mint { background: var(--mint); }
 .round.sun { background: var(--sun); } .round.sun svg { stroke: var(--navy); }
 .rules b { display: block; font: 400 1.375rem var(--display); }
 .rules span:not(.round) { font-size: .9375rem; color: var(--muted); }
 
-.steps { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; margin-top: 50px; }
-.steps .sh { font-size: 2.125rem; }
-.steps ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.steps li { background: var(--bg); border-radius: 24px; padding: 22px; }
-.steps b { font: 400 1.375rem var(--display); display: block; }
-.steps li span { font-size: .9375rem; color: var(--muted); }
-.steps i { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--sun); color: var(--navy); font: 400 1.25rem var(--display); font-style: normal; margin-bottom: 10px; filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff); }
 
 .hello { display: grid; grid-template-columns: auto 1fr auto; gap: 30px; align-items: center; }
 .hello .stk { width: 120px; }
@@ -125,8 +117,6 @@ footer span { margin-right: auto; }
   .arrival { max-width: 520px; margin-inline: 40px; }
   .slots { grid-template-columns: repeat(3, 1fr); }
   .slot.blank:nth-of-type(n+3) { display: none; }
-  .rules { grid-template-columns: 1fr 1fr; }
-  .steps { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
   .top { height: 80px; }
@@ -144,8 +134,7 @@ footer span { margin-right: auto; }
   .head .stk { display: none; }
   .slots { grid-template-columns: repeat(2, 1fr); gap: 20px 14px; }
   .slot.blank { display: none; }
-  .steps ol { grid-template-columns: 1fr; gap: 14px; }
-  .rules { gap: 30px 16px; }
+  .rules { grid-template-columns: 1fr; gap: 30px; }
   .round { width: 100px; height: 100px; }
   .round svg { width: 44px; }
   .hello { grid-template-columns: 1fr; }
